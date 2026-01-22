@@ -1,0 +1,288 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f6f7fb;
+    margin: 0;
+    color: #222;
+}
+.site-header {
+    background: #fff;
+    color: #333;
+    padding: 1.2rem 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border-bottom: 3px solid #b71c1c;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.header-right {
+    text-align: right;
+}
+.header-content h1 {
+    margin: 0;
+    color: #b71c1c;
+    font-size: 2rem;
+}
+.current-datetime {
+    font-size: 1rem;
+    color: #b71c1c;
+    font-weight: 500;
+}
+.current-datetime i {
+    margin-right: 0.4rem;
+}
+.time-now {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #b71c1c;
+}
+.tz-label {
+    display: block;
+    font-size: 0.85rem;
+    color: #888;
+    margin-top: 0.2rem;
+}
+.airline-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    margin-top: 0.2rem;
+}
+.banner-wrapper {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+}
+.header-banner {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    letter-spacing: 3px;
+    user-select: none;
+}
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.flight-section-title {
+    font-size: 1.4rem;
+    margin: 2.5rem 0 1.2rem 0;
+    color: #b71c1c;
+    letter-spacing: 1px;
+}
+.flight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+.flight-card {
+    background: #fff;
+    border-radius: 26px;
+    box-shadow: 0 8px 32px rgba(183,28,28,0.16);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #f0f0f0;
+    width: 480px;
+    height: 500px;
+    font-size: 1.15rem;
+    position: relative;
+}
+.flight-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+.flight-info {
+    padding: 1.5rem 1.7rem 1.2rem 1.7rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.flight-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+.flight-header img {
+    display: none;
+}
+.flight-no {
+    font-weight: 700;
+    color: #b71c1c;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.flight-no i {
+    color: #b71c1c;
+}
+.airline-name {
+    font-weight: 500;
+    color: #b71c1c;
+    font-size: 1rem;
+    opacity: 0.6;
+}
+.route {
+    font-size: 1.05rem;
+    color: #333;
+}
+.time-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.98rem;
+}
+.timezone-label {
+    font-size: 0.93rem;
+    color: #b71c1c;
+    font-weight: 500;
+}
+.duration {
+    font-size: 0.97rem;
+    color: #444;
+}
+.status-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.3em 0.9em;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    background: #b71c1c;
+    letter-spacing: 0.5px;
+    z-index: 10;
+}
+.status-ontime { background: #43a047; }
+.status-boarding { background: #fbc02d; color: #b71c1c; }
+.status-departed { background: #b71c1c; }
+.other-timezones {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(183,28,28,0.10);
+    max-width: 900px;
+    margin: 3rem auto 0 auto;
+    padding: 2rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.other-timezones h3 {
+    color: #b71c1c;
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+    letter-spacing: 1px;
+}
+.timezone-list {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.timezone-item {
+    text-align: center;
+    min-width: 180px;
+}
+.timezone-item .tz-name {
+    font-weight: 600;
+    color: #b71c1c;
+    font-size: 1.05rem;
+}
+.timezone-item .tz-time {
+    font-size: 1.5rem;
+    color: #333;
+    margin-top: 0.3rem;
+}
+.timezone-item .tz-zone {
+    font-size: 0.85rem;
+    color: #888;
+    margin-top: 0.2rem;
+}
+.site-footer {
+    background: #720808;
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem 0 1.2rem 0;
+    margin-top: 3rem;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+.footer-content p {
+    margin: 0.2em 0;
+}
+.flight-pairs {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+}
+.flight-pair-row {
+    display: flex;
+    flex-direction: row;
+    gap: 2.5rem;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 0.5rem;
+    align-items: center;
+}
+.arrow-icon {
+    font-size: 3.5rem;
+    color: #b71c1c;
+    margin: 0 1.5rem;
+    user-select: none;
+    font-weight: bold;
+}
+@media (max-width: 900px) {
+    .flight-pair-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+    .arrow-icon {
+        transform: rotate(90deg);
+        margin: 0.5rem 0;
+    }
+}
+@media (max-width: 700px) {
+    .header-content { flex-direction: column; gap: 0.7rem; }
+    .flight-grid { grid-template-columns: 1fr; }
+    main { padding: 0 0.2rem; }
+}
